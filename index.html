@@ -64,11 +64,11 @@ svg{width:100%;height:auto;display:block}.mut{color:var(--mut);font-size:12px}
 .txr{text-align:right;display:flex;align-items:center;gap:10px}.x{background:var(--track);border:0;color:var(--mut);width:28px;height:28px;border-radius:50%;cursor:pointer}
 .seg{display:flex;flex-wrap:wrap;gap:8px}.seg3{display:grid;grid-template-columns:repeat(3,1fr)}.seg button{flex:1 1 96px;min-height:44px;border-radius:14px;border:1.5px solid var(--line);background:var(--tile);color:var(--ink);font:inherit;font-weight:700;cursor:pointer}.seg button.on{background:linear-gradient(135deg,var(--ac),var(--ac2));color:#fff;border-color:transparent;box-shadow:0 4px 14px var(--acA)}.seg button.on.wd{background:linear-gradient(135deg,#e11d48,#fb7185);box-shadow:0 4px 14px #e11d4859}.seg.mode button{min-height:50px;font-size:15px}
 .qc{position:relative;overflow:hidden;border-radius:22px;padding:14px 18px;margin-bottom:14px;background:var(--qbg);border:1px solid var(--qb);box-shadow:var(--sh);cursor:pointer;-webkit-tap-highlight-color:transparent}
-.qk{position:relative;z-index:1;font-size:12.5px;font-weight:800;color:var(--qk);margin-bottom:9px}
+.qk{position:relative;z-index:1;font-size:13px;font-weight:800;color:var(--qk);margin-bottom:9px}
 #qbody{position:relative;z-index:1;overflow:hidden;min-height:60px}
-.qm{font-size:12.5px;font-weight:500;line-height:1.6;color:var(--ink)}
+.qm{font-size:13px;font-weight:500;line-height:1.6;color:var(--ink)}
 .qe{font-size:14px;margin-top:6px;color:var(--mut);font-style:italic;line-height:1.45}
-.qa{font-size:12.5px;margin-top:8px;font-weight:700;color:var(--qk)}
+.qa{font-size:13px;margin-top:8px;font-weight:700;color:var(--qk)}
 .qin{animation:qin .7s cubic-bezier(.2,.8,.2,1)}.qout{animation:qout .35s ease-in forwards}
 @keyframes qin{from{opacity:0;transform:translateY(14px) scale(.98)}to{opacity:1;transform:none}}
 @keyframes qout{to{opacity:0;transform:translateY(-12px)}}
@@ -84,14 +84,14 @@ svg{width:100%;height:auto;display:block}.mut{color:var(--mut);font-size:12px}
 details.acc{background:var(--card);border:1px solid var(--cardb);border-radius:20px;margin-bottom:12px;box-shadow:var(--sh);overflow:hidden;backdrop-filter:blur(14px)}
 details.acc summary{cursor:pointer;padding:15px 16px;font-weight:800;font-size:15px;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px}
 details.acc summary::-webkit-details-marker{display:none}details.acc summary::after{content:'＋';color:var(--ac);font-size:18px}details.acc[open] summary::after{content:'−'}
-.accb{padding:0 16px 16px;font-size:12.5px;line-height:1.65}.accb h4{margin:14px 0 4px;font-size:12.5px}.accb ul{padding-left:18px}.accb li{margin:5px 0}.accb p{margin:6px 0}
+.accb{padding:0 16px 16px;font-size:13px;line-height:1.65}.accb h4{margin:14px 0 4px;font-size:13px}.accb ul{padding-left:18px}.accb li{margin:5px 0}.accb p{margin:6px 0}
 .note{font-size:11.5px;color:var(--mut);margin-top:10px;line-height:1.5}
-.res{background:var(--track);border-radius:12px;padding:10px 12px;margin-top:10px;font-size:12.5px;line-height:1.7}
-.chk{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line);font-size:12.5px;margin:0;color:var(--ink)}.chk:last-of-type{border:0}.chk input{margin-top:2px;flex:0 0 auto}
+.res{background:var(--track);border-radius:12px;padding:10px 12px;margin-top:10px;font-size:13px;line-height:1.7}
+.chk{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line);font-size:13px;margin:0;color:var(--ink)}.chk:last-of-type{border:0}.chk input{margin-top:2px;flex:0 0 auto}
 
 .d.on{min-height:0}
 .acts{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-bottom:14px}
-.ab{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-height:76px;padding:8px 4px;border-radius:18px;border:1px solid var(--cardb);background:var(--card);color:var(--ink);font:inherit;font-size:12.5px;font-weight:800;cursor:pointer;box-shadow:var(--sh);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);text-align:center;line-height:1.2;transition:transform .12s}
+.ab{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-height:76px;padding:8px 4px;border-radius:18px;border:1px solid var(--cardb);background:var(--card);color:var(--ink);font:inherit;font-size:13px;font-weight:800;cursor:pointer;box-shadow:var(--sh);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);text-align:center;line-height:1.2;transition:transform .12s}
 .ab:active{transform:scale(.96)}.ab i{font-style:normal;font-size:22px}
 .ov{position:fixed;inset:0;z-index:50;background:#0007;display:flex;align-items:flex-end;justify-content:center}
 .sheet{width:100%;max-width:520px;background:var(--ringin);color:var(--ink);border-radius:24px 24px 0 0;padding:18px 16px calc(18px + env(safe-area-inset-bottom,0px));box-shadow:0 -10px 40px #0005;border:1px solid var(--cardb)}
@@ -99,19 +99,19 @@ details.acc summary::-webkit-details-marker{display:none}details.acc summary::af
 .gi{flex:1;display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:50px;padding:8px 14px;border-radius:14px;border:1.5px solid var(--line);background:var(--tile);color:var(--ink);font:inherit;font-size:14px;cursor:pointer;text-align:left}
 .gi.on{border-color:var(--ac);box-shadow:0 0 0 3px var(--acA)}
 .gi.add{border-style:dashed;color:var(--ac);font-weight:800;justify-content:center;width:100%;flex:none}
-.crs label,.crs .chk,.crs .res,.crs .note,.crs .mut,.crs .crsub{font-size:12.5px}
+.crs label,.crs .chk,.crs .res,.crs .note,.crs .mut,.crs .crsub{font-size:13px}
 .crs h2{font-size:14px}
 .hero{position:relative;overflow:hidden;border-radius:24px;padding:18px 16px 16px;margin:6px 0 16px;color:#fff;background:linear-gradient(135deg,#0e7490,#0891b2 55%,#22d3ee);box-shadow:0 12px 26px #0891b255}
 .hero::before{content:'';position:absolute;inset:0;background:radial-gradient(120% 90% at 0% 0%,#ffffff40,transparent 55%);pointer-events:none}
 .hero>*{position:relative}
-.hero .kk{font-size:12.5px;font-weight:700;opacity:.92}
+.hero .kk{font-size:13px;font-weight:700;opacity:.92}
 .hero h1{background:none;-webkit-background-clip:border-box;background-clip:border-box;color:#fff;font-size:26px;margin:4px 0 6px}
 .hero .crsub{color:#fffffff0;line-height:1.55}
 .hero .meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}.hero .meta span{background:#ffffff2e;border-radius:99px;padding:3px 10px;font-size:12px;font-weight:700}
 .hero .hp{height:8px;background:#ffffff40;border-radius:9px;overflow:hidden;margin-top:16px}.hero .hp i{display:block;height:100%;background:#fff;border-radius:9px;transition:width .4s}
-.hero .hrow{display:flex;justify-content:space-between;gap:10px;margin-top:6px;font-size:12.5px;font-weight:700}
+.hero .hrow{display:flex;justify-content:space-between;gap:10px;margin-top:6px;font-size:13px;font-weight:700}
 .hero .btn{background:#fff;color:#0e7490;box-shadow:none;margin-top:14px;width:100%}
-.secl{font-size:12.5px;color:var(--mut);font-weight:700;margin:2px 2px 8px}
+.secl{font-size:13px;color:var(--mut);font-weight:700;margin:2px 2px 8px}
 details.acc.mod{scroll-margin-top:64px}
 details.acc.mod summary{justify-content:flex-start;gap:12px;padding:13px 14px}
 details.acc.mod summary::after{margin-left:auto}
@@ -146,7 +146,7 @@ const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;',
 const cap=s=>s[0].toUpperCase()+s.slice(1),tri=n=>n*(n+1)/2,uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6);
 // ---------- state ----------
 const CH='dxm';
-const defState=()=>{const o={v:1,rev:0,set:{cur:'₹',target:100000,start:nowStr(),cntU:0,done:0},base:{},paid:{},meth:{},last:{},U:[],V:[],X:[],cg:[],DT:[],FC:[],FT:[],mm:{chk:{},done:{}},pstart:{d:'',x:'',m:''},banks:[{id:'b1',name:'Bank'}],cust:{}};for(const m of CH){o.cust[m]=Array(PLAN[m].N).fill(0);o.base[m]=PLAN[m].dbase;o.paid[m]=Array(PLAN[m].N).fill(0);o.meth[m]=Array(PLAN[m].N).fill(0);o.last[m]=null}return o};
+const defState=()=>{const o={v:1,rev:0,set:{cur:'₹',target:100000,start:nowStr(),cntU:0,done:0},base:{},paid:{},meth:{},last:{},U:[],V:[],X:[],cg:[],DT:[],FC:[],FT:[],mm:{chk:{},done:{}},pstart:{d:'',x:'',m:''},banks:[{id:'b1',name:'Bank'}],cust:{},when:{}};for(const m of CH){o.when[m]=Array(PLAN[m].N).fill(-1);o.cust[m]=Array(PLAN[m].N).fill(0);o.base[m]=PLAN[m].dbase;o.paid[m]=Array(PLAN[m].N).fill(0);o.meth[m]=Array(PLAN[m].N).fill(0);o.last[m]=null}return o};
 function norm(r){const o=defState();Object.assign(o.set,r.set||{});o.rev=r.rev||0;for(const m of CH){if(r.base&&r.base[m]>=1)o.base[m]=r.base[m];for(const k of ['paid','meth']){const a=(r[k]||{})[m];if(Array.isArray(a)&&a.length===PLAN[m].N)o[k][m]=a}o.last[m]=(r.last||{})[m]||null}for(const k of ['U','V','X'])o[k]=Array.isArray(r[k])?r[k]:[];o.mm={chk:Object.assign({},(r.mm&&r.mm.chk)||{}),done:Object.assign({},(r.mm&&r.mm.done)||{})};
  o.FC=Array.isArray(r.FC)?r.FC.filter(c=>c&&c.id&&c.code).map(c=>({id:String(c.id),code:String(c.code).toUpperCase().slice(0,5),rate:+c.rate>0?+c.rate:0})):[];
  o.FT=Array.isArray(r.FT)?r.FT.filter(t=>t&&t.id&&t.cid&&+t.amt>0).map(t=>({id:String(t.id),cid:String(t.cid),date:t.date||'',type:t.type==='W'?'W':'D',amt:+t.amt,note:t.note||''})):[];
@@ -154,7 +154,7 @@ function norm(r){const o=defState();Object.assign(o.set,r.set||{});o.rev=r.rev||
  o.DT=Array.isArray(r.DT)?r.DT.filter(d=>d&&d.id&&d.name).map(d=>({id:String(d.id),name:String(d.name).slice(0,30),total:+d.total||0,date:d.date||'',note:d.note||'',pays:Array.isArray(d.pays)?d.pays.filter(p=>p&&p.id&&+p.amt>0).map(p=>({id:String(p.id),date:p.date||'',amt:+p.amt,note:p.note||''})):[]})):[];o.pstart=Object.assign({d:'',x:'',m:''},r.pstart||{});
  if(Array.isArray(r.banks))o.banks=r.banks.filter(b=>b&&b.id&&b.name).map(b=>({id:String(b.id),name:String(b.name).slice(0,20)}));
  const bk=o.banks[0]?o.banks[0].id:'C',fk=k=>k==='B'?bk:k;
- for(const m of CH){const c=(r.cust||{})[m];if(Array.isArray(c)&&c.length===PLAN[m].N)o.cust[m]=c.map(x=>+x||0);o.meth[m]=o.meth[m].map(k=>k?fk(k):0)}
+ for(const m of CH){const c=(r.cust||{})[m];if(Array.isArray(c)&&c.length===PLAN[m].N)o.cust[m]=c.map(x=>+x||0);o.meth[m]=o.meth[m].map(k=>k?fk(k):0);const w=(r.when||{})[m];o.when[m]=Array.isArray(w)&&w.length===PLAN[m].N?w.map(x=>Number.isInteger(x)?x:-1):Array(PLAN[m].N).fill(-1);o.paid[m].forEach((v,k)=>{if(v&&o.when[m][k]<0)o.when[m][k]=k})}
  o.U=o.U.map(t=>t.meth?Object.assign({},t,{meth:fk(t.meth)}):t);o.X=o.X.map(t=>Object.assign({},t,{from:fk(t.from),to:fk(t.to)}));return o}
 let st=defState(),user=null,offline=false,cur='',pend=null,conf=null,rv=null,fb=null,auth=null,db=null,unsub=null,cloud=FB_ON?'sync':'demo';
 let pm=ls.get('pm')||'C',uMode='D',uGoal='ef',uAdd=0,mmOpen=null,iMode='I',iSrc='x';
@@ -180,7 +180,7 @@ function idx(m){const c=PLAN[m],[y,mo,d]=sd(m).split('-').map(Number),n=new Date
 function dt(m,i){const c=PLAN[m],[y,mo,d]=sd(m).split('-').map(Number);
  if(c.step==='month')return new Date(Date.UTC(y,mo-1+i,1)).toLocaleDateString('en-GB',{month:'short',year:'2-digit',timeZone:'UTC'});
  return new Date(Date.UTC(y,mo-1,d)+i*(c.step==='week'?7:1)*864e5).toLocaleDateString('en-GB',{day:'numeric',month:'short',timeZone:'UTC'})}
-const missed=m=>{const t=idx(m),a=[];st.paid[m].forEach((p,i)=>{if(!p&&i+1<t)a.push(i)});return a};
+const missed=m=>{const t=idx(m),a=[],u=new Set();st.paid[m].forEach((p,k)=>{if(p)u.add(st.when[m][k])});for(let i=0;i<t-1&&i<PLAN[m].N;i++)if(!u.has(i))a.push(i);return a};
 const savedOf=m=>st.paid[m].reduce((a,v,i)=>a+(v?amt(m,i):0),0);
 const vs=t=>t.k==='W'?-t.amt:t.amt,invFrom=k=>st.V.filter(t=>t.src===k).reduce((a,t)=>a+vs(t),0),bal=()=>st.U.reduce((a,t)=>a+(t.type==='D'?t.amt:-t.amt),0)-invFrom('u'),availOf=k=>k==='u'?bal():savedOf('x')-invFrom('x');
 const mk=k=>k==='C'?'C':(st.banks.some(b=>b.id===k)?k:'C');
@@ -197,16 +197,21 @@ const gBal=id=>st.U.filter(t=>tg(t)===id).reduce((a,t)=>a+(t.type==='D'?t.amt:-t
 const dPaid=d=>d.pays.reduce((a,p)=>a+p.amt,0);
 // ---------- actions ----------
 function closeAmt(){const o=$('ov');if(o)o.remove()}
-function openAmt(m,i){closeAmt();const P=PLAN[m],p=st.paid[m][i],v=p?amt(m,i):'',u=P.unit.toLowerCase();
+const useCard=(m,k,per)=>{const a=amt(m,k);st.paid[m][k]=1;st.cust[m][k]=a;st.when[m][k]=per;st.meth[m][k]=PM();st.last[m]={day:k+1,on:nowStr()}};
+const freeCard=(m,k)=>{st.paid[m][k]=0;st.cust[m][k]=0;st.meth[m][k]=0;st.when[m][k]=-1};
+function openAmt(m,k){closeAmt();const P=PLAN[m],N=P.N,u=P.unit.toLowerCase(),a=amt(m,k),used=st.paid[m][k],t=idx(m),ti=t-1,ms=missed(m),tk=st.paid[m].findIndex((v,j)=>v&&st.when[m][j]===ti);
+ let msg='',btn='',go=null,per=ti;
+ if(used){const w=st.when[m][k];msg=`✔ Savings marked · used for ${esc(P.unit)} ${w+1} · ${esc(dt(m,w))}${st.meth[m][k]?' · '+esc(mname(st.meth[m][k])):''}`}
+ else if(t<1)msg='This plan has not started yet. It starts on '+esc(dt(m,0))+'.';
+ else if(t>N)msg='The plan period is over.';
+ else if(tk<0){msg=`Use this card for ${esc(P.unit)} ${t} · ${esc(dt(m,ti))}?`;btn='Mark savings ✓';go=()=>useCard(m,k,ti)}
+ else if(ms.length){per=ms[0];msg=`${esc(P.now)} is already marked. Use this card for the missed ${u} ${per+1} · ${esc(dt(m,per))}?`;btn='Mark for missed '+u;go=()=>useCard(m,k,per)}
+ else{msg=`${esc(P.now)} is already marked (${fm(amt(m,tk))}). Replace it with this card?`;btn='Replace';go=()=>{freeCard(m,tk);useCard(m,k,ti)}}
  const o=document.createElement('div');o.id='ov';o.className='ov';
- o.innerHTML=`<div class="sheet" role="dialog" aria-modal="true"><h2 style="margin-bottom:2px">${esc(P.unit+' '+(i+1)+' · '+dt(m,i))}</h2><div class="mut">${p?'✔ Savings marked. You can change the amount or remove it.':'Enter any amount you saved for this '+u+'.'}</div><label>Amount (${esc(st.set.cur.trim())})</label><input type="number" id="oa" inputmode="decimal" min="1" value="${v}" placeholder="Any amount"><div class="mut" style="margin-top:8px">Saved as ${esc(mplain(p?(st.meth[m][i]||'C'):PM()))}</div><div class="err" id="om"></div><button class="btn g" id="os" style="width:100%;margin-top:6px">${p?'Update amount':'Mark savings ✓'}</button><div class="row" style="gap:8px;margin-top:10px"><button class="btn nt" id="oc" style="flex:1">Cancel</button>${p?'<button class="btn out" id="orm" style="flex:1">Remove</button>':''}</div></div>`;
- document.body.appendChild(o);
- o.onclick=e=>{if(e.target===o)closeAmt()};$('oc').onclick=closeAmt;
- $('os').onclick=()=>{const a=Math.round(+$('oa').value*100)/100;if(!(a>0))return $('om').textContent='Enter an amount greater than 0.';
-  st.paid[m][i]=1;st.cust[m][i]=a;if(!p)st.meth[m][i]=PM();st.last[m]={day:i+1,on:nowStr()};persist();closeAmt();draw()};
- if($('orm'))$('orm').onclick=()=>{st.paid[m][i]=0;st.cust[m][i]=0;st.meth[m][i]=0;persist();closeAmt();draw()};
- $('oa').onkeydown=e=>{if(e.key==='Enter')$('os').click()};
- setTimeout(()=>{const e=$('oa');if(e)e.focus()},50)}
+ o.innerHTML=`<div class="sheet" role="dialog" aria-modal="true"><div class="big" style="margin:0 0 4px;text-align:left">${fm(a)}</div><div class="mut">${msg}</div>${go?`<div class="mut" style="margin-top:8px">Saved as ${esc(mplain(PM()))}</div>`:''}${go?`<button class="btn g" id="os" style="width:100%;margin-top:14px">${btn}</button>`:''}<div class="row" style="gap:8px;margin-top:10px"><button class="btn nt" id="oc" style="flex:1">${go||used?'Cancel':'Close'}</button>${used?'<button class="btn out" id="orm" style="flex:1">Remove</button>':''}</div></div>`;
+ document.body.appendChild(o);o.onclick=e=>{if(e.target===o)closeAmt()};$('oc').onclick=closeAmt;
+ if(go)$('os').onclick=()=>{go();persist();closeAmt();draw()};
+ if(used)$('orm').onclick=()=>{freeCard(m,k);persist();closeAmt();draw()}}
 const umsg=t=>{const e=$('ust');if(e)e.textContent=t};
 function addTx(){const type=uMode,g=ug(),cat=goalName(g),a=Math.round(+$('amt').value*100)/100,note=$('note').value.trim(),me=PM();
  if(!(a>0))return umsg('Enter an amount first.');
@@ -223,7 +228,7 @@ function addX(){const a=Math.round(+$('xamt').value*100)/100,f=$('xfrom').value,
  st.X.push({id:uid(),date:nowStr(),from:f,to,amt:a,note:$('xnote').value.trim()});persist();draw()}
 const del=(k,id)=>{st[k]=st[k].filter(t=>t.id!==id);persist();draw()};
 // ---------- views ----------
-function chart(m){const P=PLAN[m],N=P.N,p=st.paid[m];let s=0;const pts=[0];p.forEach((v,i)=>{if(v)s+=amt(m,i);pts.push(s)});
+function chart(m){const P=PLAN[m],N=P.N,p=st.paid[m];let s=0;const per=Array(N).fill(0),pts=[0];p.forEach((v,k)=>{const w=st.when[m][k];if(v&&w>=0&&w<N)per[w]+=amt(m,k)});per.forEach(v=>{s+=v;pts.push(s)});
  const T=Math.max(1,s),X=d=>40+d/N*340,Y=v=>190-v/T*170;let ac='M'+X(0)+' '+Y(0),g='';pts.forEach((v,i)=>{if(i)ac+='L'+X(i)+' '+Y(v)});
  const sh=v=>v>=10000?Math.round(v/1000)+'k':Math.round(v);
  [0,.25,.5,.75,1].forEach(f=>g+=`<line x1="40" x2="380" y1="${Y(T*f)}" y2="${Y(T*f)}" class="cl" stroke-width=".6"/><text x="36" y="${Y(T*f)+3}" font-size="8" text-anchor="end" class="ct">${sh(T*f)}</text><text x="${X(N*f)}" y="206" font-size="8" text-anchor="middle" class="ct">${Math.round(N*f)}</text>`);
@@ -231,21 +236,22 @@ function chart(m){const P=PLAN[m],N=P.N,p=st.paid[m];let s=0;const pts=[0];p.for
  return `<svg viewBox="0 0 400 220">${g}<path d="${ac}" fill="none" stroke="${P.ac}" stroke-width="3"/><text x="46" y="10" font-size="9" fill="${P.ac}">— Your savings (${fm(s)})</text></svg>`}
 const lastCard=(a,sub,d)=>a?`<div class="card row"><div><div class="mut">Last saved</div><div style="font-size:18px"><b>${a}</b>${sub?' · '+sub:''}</div></div><span class="mut">${d||''}</span></div>`:'';
 function lastBar(m){const p=st.paid[m];let L=st.last[m],i=L&&p[L.day-1]?L.day-1:-1;if(i<0){L=null;for(let k=p.length-1;k>=0;k--)if(p[k]){i=k;break}}
- return i<0?'':lastCard(fm(amt(m,i)),PLAN[m].unit+' '+(i+1)+(st.meth[m][i]?' · '+mname(st.meth[m][i]):''),L?L.on:'')}
+ return i<0?'':lastCard(fm(amt(m,i)),PLAN[m].unit+' '+((st.when[m][i]>=0?st.when[m][i]:i)+1)+(st.meth[m][i]?' · '+mname(st.meth[m][i]):''),L?L.on:'')}
 const methodBar=()=>`<div class="card"><h2>Savings Method</h2><div class="seg">${mseg()}</div><div class="mut" style="margin-top:8px">Items you mark saved will be recorded as ${esc(mplain(PM()))}.${st.banks.length?'':' Add your bank accounts in ⚙️ Settings.'}</div></div>`;
 const backBar=()=>'<button class="back" data-t="">← Back</button>';
 function customCard(m,t){const P=PLAN[m],N=P.N,u=P.unit.toLowerCase();
  return `<div class="card"><h2>✎ Save any amount</h2><div class="mut">Pick a ${u} number and type any amount you want to save for it. It replaces the usual amount for that ${u}. Tap the tile again to undo.</div><div class="phone" style="grid-template-columns:104px 1fr;margin-top:8px"><input type="number" id="cu_i" min="1" max="${N}" value="${Math.min(N,Math.max(1,t))}" aria-label="${P.unit} number"><input type="number" id="cu_a" inputmode="decimal" placeholder="Amount (${esc(st.set.cur.trim())})"></div><button class="btn g" id="cu_b" style="width:100%;margin-top:10px">Save amount</button><div id="cu_m" class="err"></div></div>`}
-function view(m){const P=PLAN[m],p=st.paid[m];let s=0,n=0;p.forEach((v,i)=>{if(v){s+=amt(m,i);n++}});
- const t=idx(m),ms=missed(m),ti=t-1,u=P.unit.toLowerCase();
- let h=`<h1>${ptitle(m)}</h1><div class="sub">Save any amount you like, on any ${u}, in any order.</div>
+function view(m){const P=PLAN[m],p=st.paid[m],W=st.when[m];let s=0,n=0;p.forEach((v,k)=>{if(v){s+=amt(m,k);n++}});
+ const t=idx(m),ms=missed(m),ti=t-1,u=P.unit.toLowerCase(),tk=p.findIndex((v,k)=>v&&W[k]===ti);
+ let h=`<h1>${ptitle(m)}</h1><div class="sub">Each ${u}, pick any card you like. Cards can be used in any order.</div>
  <div class="card"><div class="stats"><div><b>${fm(s)}</b><span>Saved</span></div><div><b>${n}/${P.N}</b><span>${cap(P.units)} marked</span></div><div><b style="color:${ms.length?'var(--r)':'var(--g)'}">${ms.length}</b><span>Missed ${P.units}</span></div></div><div class="pb"><i style="width:${Math.min(100,n/P.N*100)}%"></i></div></div>`;
  h+=lastBar(m)+methodBar();
  if(t<1)h+=`<div class="card">This plan starts on ${dt(m,0)}.</div>`;
- else if(t<=P.N)h+=`<div class="card row"><div><div class="mut">${P.now} · ${dt(m,ti)}</div><div style="font-size:18px">${p[ti]?`<b>${fm(amt(m,ti))}</b>`:`${P.unit} ${t}`}</div></div>${p[ti]?'<span style="color:var(--g);font-weight:800">✔ Savings marked</span>':`<button class="btn" data-i="${ti}">Add savings</button>`}</div>`;
+ else if(t<=P.N)h+=`<div class="card row"><div><div class="mut">${P.now} · ${dt(m,ti)}</div><div style="font-size:18px">${tk>=0?`<b>${fm(amt(m,tk))}</b>`:`${P.unit} ${t}`}</div></div>${tk>=0?'<span style="color:var(--g);font-weight:800">✔ Savings marked</span>':'<span class="mut">Pick a card below</span>'}</div>`;
  else h+=`<div class="card">The plan period is over.</div>`;
  h+=`<div class="card">${chart(m)}</div>
- <div class="card"><div id="grid" class="${P.step==='month'?'mo':''}">${p.map((v,i)=>`<button class="d ${v?'on':''} ${i+1===t&&!v?'today':''}" data-i="${i}">${v?'✓':i+1}${v?`<small>${fm(amt(m,i))}</small>`:''}${P.step==='month'?`<small>${dt(m,i)}</small>`:''}</button>`).join('')}</div><div class="mut" style="margin-top:10px">Tap any ${u}, in any order, and enter the amount you saved. Tap a marked ${u} to change or remove it.</div></div>
+ <div class="card"><div id="grid" class="${P.step==='month'?'mo':''}">${p.map((v,k)=>`<button class="d ${v?'on':''}" data-i="${k}">${v?'✓':amt(m,k)}${v?`<small>${fm(amt(m,k))}</small>`:''}</button>`).join('')}</div><div class="mut" style="margin-top:10px">Choose any card for ${P.now.toLowerCase()}, based on the money you have — for example ${fm(base(m))} today, ${fm(P.N*base(m))} tomorrow, ${fm(11*base(m))} the day after. Tap a used card to remove it.</div></div>
+ <div class="card"><h2>💰 Card values</h2><div class="mut">Cards run from ${fm(base(m))} to ${fm(P.N*base(m))} (${fm(base(m))} × 1 to ${P.N}). Total of all cards: ${fm(tot(m))}. Used cards keep their amount if you change this.</div><label>Amount per step (${esc(st.set.cur.trim())})</label><input type="number" id="pbv" inputmode="numeric" min="1" value="${base(m)}"><button class="btn" id="pbs" style="width:100%;margin-top:10px">Save amount</button></div>
  <div class="card"><h2>📅 Start date for this plan</h2><div class="mut">By default this plan uses your main start date (${new Date(st.set.start+'T00:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})}). If you began this plan on a different day, set it here.</div><label>This plan started on</label><input type="date" id="psd" value="${sd(m)}"><div class="row" style="margin-top:10px;gap:8px"><button class="btn" id="psb" style="flex:1">Save date</button>${st.pstart[m]?'<button class="btn nt" id="psr" style="flex:1">Use main date</button>':''}</div></div>`;return h}
 function viewU(){const c=PLAN.u,dep=st.U.filter(t=>t.type==='D').reduce((a,t)=>a+t.amt,0),wd=st.U.filter(t=>t.type==='W').reduce((a,t)=>a+t.amt,0),b=bal(),cat={};
  st.U.filter(t=>t.type==='W').forEach(t=>{const k=goalName(tg(t));cat[k]=(cat[k]||0)+t.amt});
@@ -297,7 +303,7 @@ function viewB(){const D=st.DT,tot_=D.reduce((a,d)=>a+d.total,0),paid=D.reduce((
  <div class="card"><h2>＋ Add a debt</h2><label style="margin-top:0">Debt name</label><input id="dn" maxlength="30" placeholder="e.g. Bike loan, Credit card, Friend"><label>Total amount (${cu})</label><input type="number" id="da" inputmode="decimal"><label>Note (optional)</label><input id="dnote" maxlength="60" placeholder="e.g. EMI 2,500 on the 5th"><button class="btn" id="dadd" style="width:100%;margin-top:14px">＋ Add debt</button><div id="dmsg" class="err"></div></div>
  ${D.length?D.map(debtCard).join(''):'<div class="card mut">No debts added yet.</div>'}`}
 function viewR(){const o=totals(),I=fm,GL=goals(),T=+st.set.target||0,byM={},addM=(k,v)=>{byM[k]=(byM[k]||0)+v};
- CH.split('').forEach(m=>{const c=PLAN[m],[y,mo,d]=sd(m).split('-').map(Number);st.paid[m].forEach((v,i)=>{if(!v)return;const x=c.step==='month'?new Date(Date.UTC(y,mo-1+i,1)):new Date(Date.UTC(y,mo-1,d)+i*(c.step==='week'?7:1)*864e5);addM(x.toISOString().slice(0,7),amt(m,i))})});
+ CH.split('').forEach(m=>{const c=PLAN[m],[y,mo,d]=sd(m).split('-').map(Number);st.paid[m].forEach((v,k)=>{if(!v)return;const i=st.when[m][k]>=0?st.when[m][k]:k,x=c.step==='month'?new Date(Date.UTC(y,mo-1+i,1)):new Date(Date.UTC(y,mo-1,d)+i*(c.step==='week'?7:1)*864e5);addM(x.toISOString().slice(0,7),amt(m,k))})});
  st.U.forEach(t=>{if(t.type==='D'&&t.date)addM(t.date.slice(0,7),t.amt)});
  const ks=Object.keys(byM).sort().slice(-6).reverse(),mx=Math.max(1,...ks.map(k=>byM[k])),dT=st.DT.reduce((a,d)=>a+d.total,0),dP=st.DT.reduce((a,d)=>a+dPaid(d),0),mt=mTot(),pct=T?Math.min(100,o.cnt/T*100):0,rem=Math.max(0,T-o.cnt),nw=new Date(),[sy,sm,sdd]=st.set.start.split('-').map(Number),dl=Math.max(0,Math.ceil((Date.UTC(sy,sm-1,sdd)+365*864e5-Date.UTC(nw.getFullYear(),nw.getMonth(),nw.getDate()))/864e5));
  return `${backBar()}<h1>Savings Report</h1><div class="sub">Your savings at a glance</div>
@@ -362,9 +368,9 @@ function home(){const o=totals(),T=+st.set.target||0,rem=Math.max(0,T-o.cnt),n=n
  const cards=Object.keys(PLAN).map(m=>{const P=PLAN[m],ms=P.N?missed(m).length:0,line=P.N?I(savedOf(m))+' saved':m==='u'?I(bal())+' balance':m==='i'?I(o.inv)+' invested':'പണത്തെക്കുറിച്ച് പഠിക്കാം';
   return `<button class="hc" data-t="${m}" style="background:linear-gradient(135deg,${P.ac},${P.ac2})"><i class="wm">${P.ic}</i><span class="ic">${P.ic}</span><b>${ptitle(m)}</b><small>${line}</small>${m==='u'?'<small>Emergency, debt, travel &amp; more</small>':''}${ms?`<em>⚠ ${ms} missed</em>`:''}</button>`}).join('');
  return `<div class="row" style="justify-content:flex-start;margin-top:6px"><img src="icon-192.png" alt="" width="48" height="48" style="border-radius:13px;box-shadow:0 4px 12px #0003"><div><h1 style="font-size:30px;margin:0;line-height:1.1">SaveMate</h1><div class="mut" style="font-weight:700">Savings Tracker</div></div><button class="gear" id="th" title="Switch light / dark theme">${themeIcon()}</button><button class="gear" data-t="s" title="Settings">⚙️</button></div>
- <div class="tbox"><div><span>🎯 Yearly Target</span><b>${T?I(T):'Not set'}</b></div><div><span>📅 Starting Date</span><b>${new Date(y,mo-1,d).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})}</b></div><div class="tp">${T?`<div class="row"><span class="mut">🏁 My Goal Progress</span><b style="font-size:13px">${Math.min(100,o.cnt/T*100).toFixed(1)}%</b></div><div class="pb" style="margin-top:6px;height:8px"><i style="width:${Math.min(100,o.cnt/T*100)}%"></i></div><div class="mut" style="margin-top:4px;font-size:11px">${I(o.cnt)} of ${I(T)}</div>`:'<span class="mut">Set a yearly target in ⚙️ Settings to see your goal progress.</span>'}</div></div><div class="chip" id="cs">${cloudText()}</div>
- ${quoteCard()}<div class="grid2">${cards}</div>
- <div class="acts"><button class="ab" data-t="b"><i>💳</i>Debt Tracker</button><button class="ab" data-t="r"><i>📊</i>Savings Report</button><button class="ab" data-t="t"><i>⇄</i>Transfer Savings</button><button class="ab" data-t="c"><i>🌍</i>Other Currencies</button></div>`}
+ <div class="tbox"><div><span>🎯 Yearly Target</span><b>${T?I(T):'Not set'}</b></div><div><span>📅 Starting Date</span><b>${new Date(y,mo-1,d).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})}</b></div><div class="tp">${T?`<div class="row"><span class="mut">🏁 My Goal Progress</span><b style="font-size:13px">${Math.min(100,o.cnt/T*100).toFixed(1)}%</b></div><div class="pb" style="margin-top:6px;height:8px"><i style="width:${Math.min(100,o.cnt/T*100)}%"></i></div><div class="mut" style="margin-top:4px;font-size:11px">${I(o.cnt)} of ${I(T)}</div>`:'<span class="mut">Set a yearly target in ⚙️ Settings to see your goal progress.</span>'}</div></div>${quoteCard()}<div class="grid2">${cards}</div>
+ <div class="acts"><button class="ab" data-t="b"><i>💳</i>Debt Tracker</button><button class="ab" data-t="r"><i>📊</i>Savings Report</button><button class="ab" data-t="t"><i>⇄</i>Transfer Savings</button><button class="ab" data-t="c"><i>🌍</i>Other Currencies</button></div>
+ <div style="text-align:center;margin-top:4px"><div class="chip" id="cs">${cloudText()}</div></div>`}
 const maskPh=p=>p?p.slice(0,-4).replace(/\d(?=.*\d{0,}$)/g,(c,i)=>i<3?c:'•')+p.slice(-4):'';
 function viewS(){const s=st.set,first=!s.done;
  return `${first?'':backBar()}<h1>${first?'Welcome! Set up your savings':'Settings'}</h1><div class="sub">${first?'You can change all of this later.':'Customize your savings plan.'}</div>
@@ -439,6 +445,7 @@ function draw(){const a=$('app'),R=document.documentElement.style,c=PLAN[cur]||P
  if(cur==='i'){a.querySelectorAll('[data-im]').forEach(e=>e.onclick=()=>{iMode=e.dataset.im;drawKeep()});$('isrc').onchange=e=>{iSrc=e.target.value;drawKeep()};$('iadd').onclick=addInv;return}
  if(cur==='g'){bindG();return}
  a.querySelectorAll('[data-i]').forEach(e=>e.onclick=()=>openAmt(cur,+e.dataset.i));
+ $('pbs').onclick=()=>{const v=Math.round(+$('pbv').value);if(!(v>=1))return;const ob=base(cur);st.paid[cur].forEach((x,k)=>{if(x&&!(st.cust[cur][k]>0))st.cust[cur][k]=(k+1)*ob});st.base[cur]=v;persist();draw()};
  $('psb').onclick=()=>{const v=$('psd').value;if(!v)return;st.pstart[cur]=v===st.set.start?'':v;persist();draw()};if($('psr'))$('psr').onclick=()=>{st.pstart[cur]='';persist();draw()}}
 function saveSettings(){let c=$('scur').value.trim()||'₹';if(/[A-Za-z]$/.test(c))c+=' ';const t=Math.max(0,Math.round(+$('star').value||0)),sd=$('ssd').value||nowStr();
  st.set.cur=c;st.set.target=t;st.set.start=sd;st.set.cntU=$('scu').checked?1:0;const first=!st.set.done;st.set.done=1;persist();if(first)go('');else{$('smsg').style.color='var(--g)';$('smsg').textContent='Saved ✔';setTimeout(()=>{const e=$('smsg');if(e)e.textContent=''},1500)}}
